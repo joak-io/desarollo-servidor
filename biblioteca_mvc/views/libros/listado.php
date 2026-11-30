@@ -39,11 +39,10 @@
 
 									<a href="<?= BASE_URL ?>/libro/editar/<?= $libro->id ?>">Editar</a>
 
-									<form action="<?= BASE_URL ?>/libro/eliminar/<?= $libro->id ?>"
-										  method="POST"
-										  style="display:inline;">
-										<button type="submit">Eliminar</button>
-									</form>
+									<form action="<?= BASE_URL ?>/libros/eliminar" method="POST" style="display:inline;">
+                                        <input type="hidden" name="id" id="id" value="<?= $libro->id ?>">
+                                        <button type="submit">Eliminar</button>
+                                    </form>
 								</td>
                             </tr>
                         <?php } ?>

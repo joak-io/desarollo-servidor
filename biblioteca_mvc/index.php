@@ -56,6 +56,10 @@ switch ($ruta) {
         case "/libros/buscarLibro":
             $controlador->buscarLibro();
             break;
+        //ELIMINAR
+        case "/libros/eliminar":
+            $controlador->eliminar();
+            break;
 
     //Socios
         case "/socios":
@@ -80,8 +84,6 @@ switch ($ruta) {
             $controladorSocios->buscarSocio();
             break;
             
-    
-    
     
     default:
     if(preg_match("#^/libro/([0-9]+)$#", $ruta, $coincidencias)){

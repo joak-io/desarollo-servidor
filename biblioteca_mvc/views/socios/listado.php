@@ -41,11 +41,10 @@
 
 									<a href="<?= BASE_URL ?>/socio/editar/<?= $socio->id ?>">Editar</a>
 
-									<form action="<?= BASE_URL ?>/socio/eliminar/<?= $socio->id ?>"
-										  method="POST"
-										  style="display:inline;">
-										<button type="submit">Eliminar</button>
-									</form>
+									<form action="<?= BASE_URL ?>/socio/eliminar" method="POST" style="display:inline;">
+                                        <input type="hidden" name="identificador" id="id" value="<?= $socio->id ?>?>">
+                                        <button type="submit">Eliminar</button>
+                                    </form>
 								</td>
                             </tr>
                         <?php } ?>

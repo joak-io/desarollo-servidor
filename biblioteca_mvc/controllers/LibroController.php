@@ -69,10 +69,13 @@ class LibroController {
         }
    }
 
-   public function eliminar($id){
-        AccesoLibro::eliminar(($id));
+   public function eliminar(){
+    if (isset($_POST["id"])){
+        $id=$_POST["id"];
+        AccesoLibro::eliminar($id);
         header('Location: ' . BASE_URL . '/libros' );
         exit;
+    }
    }
 
    public function buscar(){
