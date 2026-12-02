@@ -1,0 +1,5 @@
+1;Carrera;2026-11-18;45;Media;Entrenamiento por el parque
+2;Natación;2026-11-19;30;Baja;Sesión de técnica
+3;Ciclismo;2026-11-20;60;Alta;Ruta con bastante desnivel
+4;Gimnasio;2026-11-21;50;Media;Trabajo de fuerza
+5;Carrera;2026-11-23;35;Alta;Entrenamiento de series
