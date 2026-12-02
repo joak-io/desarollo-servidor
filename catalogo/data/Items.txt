@@ -1,0 +1,4 @@
+1;Ichi el brujo Nº1;manga;Osamu Nishi y Shiro Usazaki;2024
+2;Ichi el brujo Nº2;manga;Osamu Nishi y Shiro Usazaki;2024
+3;Free Spirits;cd;Ca7riel & Paco Amoroso;2025
+
